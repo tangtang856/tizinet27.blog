@@ -28,7 +28,7 @@
 - [百科知识库](https://tizinet27.blog/kb/index.html): 涵盖基础概念、传输协议、分流路由规则、加密机制与常见术语的标准百科词条。
 - [推荐栏目](https://tizinet27.blog/recommendations/index.html): 围绕「首选梯子推荐」主题，按高性价比入门、专线办公、不限时备用等场景匹配 15 家品牌方案。
 - [排行栏目](https://tizinet27.blog/rankings/index.html): 结合顺位推荐、每 GB 单价与客户端生态整理的 15 家品牌多维度对比榜单。
-- [VPN推荐](https://tizinet27.blog/vpn/index.html): 聚焦 2027 年标准 VPN 选型方法、WireGuard / OpenVPN / IKEv2 协议对比、无日志隐私核验与多平台场景使用指南。
+- [VPN推荐](https://tizinet27.blog/vpn/index.html): 2027 精选 VPN推荐 专题：主推不限制流量上限的跳跳鱼加速器（国内专用打游戏不卡顿），本站链接注册永久享有【6折优惠】（新购与续费通用），附每日签到、邀请返利与账单攻略。
 - [测评栏目](https://tizinet27.blog/reviews/index.html): 完整收录 15 家品牌的在售套餐价格、月度流量、端口速率、优惠码及适用场景实测档案。
 - [使用教程](https://tizinet27.blog/guides/index.html): 系统收录 80 篇面向 Windows、macOS、iOS、Android、Linux、OpenWrt 软路由及品牌接入的实操教程。
 - [博客文章](https://tizinet27.blog/blog/index.html): 系统收录 160 篇涵盖 15 家品牌深度分析、横向对比、运营商路由观察与协议排错的专栏文章。

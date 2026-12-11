@@ -22,13 +22,14 @@
         <path d="M585 297 Q660 247 725 184 T870 146" fill="none" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/>
         <path d="M585 363 Q660 294 725 253 T870 215" fill="none" stroke="#10b981" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 6"/>
         <circle cx="870" cy="146" r="8" fill="#0284c7"/><circle cx="870" cy="215" r="7" fill="#10b981"/>
-  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
-  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">监控排错 · 入门</text>
-  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">Mihomo RESTful API …</text>
-  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">实时查看每个连接的命中规则、出站节点与消耗字节数，精准揪出偷跑…</text>
-  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#0284c7" stroke-opacity="0.35"/>
-  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#0369a1">适用范围: 监控排错 · 入门</text>
-  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#10b981" stroke-opacity="0.35"/>
-  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
-  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+  <rect x="72" y="88" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="177" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">监控排错 · 入门</text>
+  <text x="72" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">Mihomo RESTfu</text>
+  <text x="72" y="218" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">l API 面板（Met…</text>
+  <text x="72" y="262" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="500" fill="#475569">实时查看每个连接的命中规则、出站节点与消耗…</text>
+  <rect x="72" y="294" width="430" height="46" rx="12" fill="#ffffff" stroke="#0284c7" stroke-opacity="0.35"/>
+  <text x="92" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#0369a1">适用范围: 监控排错 · 入门</text>
+  <rect x="72" y="354" width="430" height="46" rx="12" fill="#ffffff" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="92" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
+  <text x="72" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
 </svg>

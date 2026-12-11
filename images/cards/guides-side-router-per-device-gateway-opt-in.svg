@@ -15,13 +15,14 @@
   <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#fb7185" stroke-opacity="0.22" stroke-width="2"/>
   <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
   <line x1="608" y1="148" x2="788" y2="138" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="788" y1="138" x2="859" y2="226" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="859" y1="226" x2="767" y2="323" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="767" y1="323" x2="603" y2="299" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="603" y1="299" x2="703" y2="230" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="703" y1="230" x2="608" y2="148" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="703" y1="230" x2="608" y2="148" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="703" y1="230" x2="788" y2="138" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="703" y1="230" x2="859" y2="226" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="703" y1="230" x2="767" y2="323" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="703" y1="230" x2="603" y2="299" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="608" cy="148" r="11" fill="#fb7185" fill-opacity="0.9"/><circle cx="608" cy="148" r="4.5" fill="#ffffff"/><circle cx="788" cy="138" r="11" fill="#f97316" fill-opacity="0.9"/><circle cx="788" cy="138" r="4.5" fill="#ffffff"/><circle cx="859" cy="226" r="11" fill="#fb7185" fill-opacity="0.9"/><circle cx="859" cy="226" r="4.5" fill="#ffffff"/><circle cx="767" cy="323" r="11" fill="#f97316" fill-opacity="0.9"/><circle cx="767" cy="323" r="4.5" fill="#ffffff"/><circle cx="603" cy="299" r="11" fill="#fb7185" fill-opacity="0.9"/><circle cx="603" cy="299" r="4.5" fill="#ffffff"/><circle cx="703" cy="230" r="18" fill="#f97316" fill-opacity="0.9"/><circle cx="703" cy="230" r="8" fill="#ffffff"/>
-  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
-  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">软路由 · 入门</text>
-  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">旁路由防断网保护：设备按需指定网关而非…</text>
-  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">让主路由继续保持稳定 DHCP，仅需科学访问的设备手动指向旁路…</text>
-  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#fb7185" stroke-opacity="0.35"/>
-  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#be123c">适用范围: 软路由 · 入门</text>
-  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#f97316" stroke-opacity="0.35"/>
-  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
-  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+  <rect x="72" y="88" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="177" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">软路由 · 入门</text>
+  <text x="72" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">旁路由防断网保护：设备按需</text>
+  <text x="72" y="218" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">指定网关而非全网强接管教程</text>
+  <text x="72" y="262" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="500" fill="#475569">让主路由继续保持稳定 DHCP，仅需科学访…</text>
+  <rect x="72" y="294" width="430" height="46" rx="12" fill="#ffffff" stroke="#fb7185" stroke-opacity="0.35"/>
+  <text x="92" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#be123c">适用范围: 软路由 · 入门</text>
+  <rect x="72" y="354" width="430" height="46" rx="12" fill="#ffffff" stroke="#f97316" stroke-opacity="0.35"/>
+  <text x="92" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
+  <text x="72" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
 </svg>

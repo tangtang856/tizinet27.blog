@@ -22,13 +22,14 @@
         <path d="M585 320 Q660 221 725 186 T870 138" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
         <path d="M585 349 Q660 289 725 246 T870 216" fill="none" stroke="#ef4444" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 6"/>
         <circle cx="870" cy="138" r="8" fill="#f59e0b"/><circle cx="870" cy="216" r="7" fill="#ef4444"/>
-  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
-  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">协议与客户端选配</text>
-  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">飞V 协议支持（Trojan, V2R…</text>
-  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">飞V 原生支持 Trojan, V2Ray 协议与 3-5台 …</text>
-  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-opacity="0.35"/>
-  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#b45309">支持协议: Trojan, V2Ray</text>
-  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#ef4444" stroke-opacity="0.35"/>
-  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">设备上限: 3-5台</text>
-  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+  <rect x="72" y="88" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="177" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">协议与客户端选配</text>
+  <text x="72" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">飞V 协议支持（Troja</text>
+  <text x="72" y="218" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">n, V2Ray）与客户…</text>
+  <text x="72" y="262" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="500" fill="#475569">飞V 原生支持 Trojan, V2Ray…</text>
+  <rect x="72" y="294" width="430" height="46" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-opacity="0.35"/>
+  <text x="92" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#b45309">支持协议: Trojan, V2Ray</text>
+  <rect x="72" y="354" width="430" height="46" rx="12" fill="#ffffff" stroke="#ef4444" stroke-opacity="0.35"/>
+  <text x="92" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#334155">设备上限: 3-5台</text>
+  <text x="72" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
 </svg>

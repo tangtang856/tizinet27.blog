@@ -22,13 +22,14 @@
         <path d="M585 310 Q660 237 725 185 T870 134" fill="none" stroke="#fb7185" stroke-width="5" stroke-linecap="round"/>
         <path d="M585 367 Q660 319 725 263 T870 238" fill="none" stroke="#f97316" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 6"/>
         <circle cx="870" cy="134" r="8" fill="#fb7185"/><circle cx="870" cy="238" r="7" fill="#f97316"/>
-  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
-  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">横向对比</text>
-  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">24–30 元纯专线与进阶方案对比：闪…</text>
-  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">剖析高稳定纯专线与高配大流量进阶方案的差异化定位：通过对比 闪…</text>
-  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#fb7185" stroke-opacity="0.35"/>
-  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#be123c">对比品牌数: 5 家</text>
-  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#f97316" stroke-opacity="0.35"/>
-  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">核验日期: 2027-12-11</text>
-  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+  <rect x="72" y="88" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="177" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">横向对比</text>
+  <text x="72" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">24–30 元纯专线与进阶</text>
+  <text x="72" y="218" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">方案对比：闪跃、隐形人、…</text>
+  <text x="72" y="262" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="500" fill="#475569">剖析高稳定纯专线与高配大流量进阶方案的差异…</text>
+  <rect x="72" y="294" width="430" height="46" rx="12" fill="#ffffff" stroke="#fb7185" stroke-opacity="0.35"/>
+  <text x="92" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#be123c">对比品牌数: 5 家</text>
+  <rect x="72" y="354" width="430" height="46" rx="12" fill="#ffffff" stroke="#f97316" stroke-opacity="0.35"/>
+  <text x="92" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#334155">核验日期: 2027-12-11</text>
+  <text x="72" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
 </svg>

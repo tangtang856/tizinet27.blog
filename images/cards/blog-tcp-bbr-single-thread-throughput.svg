@@ -22,13 +22,14 @@
         <circle cx="651" cy="229" r="10" fill="#6366f1"/>
         <circle cx="834" cy="326" r="12" fill="#e11d48"/>
         <circle cx="801" cy="186" r="9" fill="#9f1239"/>
-  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
-  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">传输调优</text>
-  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">TCP BBR 拥塞控制对跨洋单线程吞…</text>
-  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">系统解析「TCP BBR 拥塞控制对跨洋单线程吞吐的提升机制」…</text>
-  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#e11d48" stroke-opacity="0.35"/>
-  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#9f1239">技术主题: 传输调优</text>
-  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity="0.35"/>
-  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">核验更新: 2027-12-11</text>
-  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+  <rect x="72" y="88" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="177" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">传输调优</text>
+  <text x="72" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">TCP BBR 拥塞控制对</text>
+  <text x="72" y="218" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">跨洋单线程吞吐的提升机制</text>
+  <text x="72" y="262" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="500" fill="#475569">系统解析「TCP BBR 拥塞控制对跨洋单…</text>
+  <rect x="72" y="294" width="430" height="46" rx="12" fill="#ffffff" stroke="#e11d48" stroke-opacity="0.35"/>
+  <text x="92" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#9f1239">技术主题: 传输调优</text>
+  <rect x="72" y="354" width="430" height="46" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity="0.35"/>
+  <text x="92" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#334155">核验更新: 2027-12-11</text>
+  <text x="72" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
 </svg>

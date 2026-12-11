@@ -15,13 +15,14 @@
   <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#10b981" stroke-opacity="0.22" stroke-width="2"/>
   <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
   <line x1="626" y1="143" x2="752" y2="145" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="752" y1="145" x2="854" y2="224" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="854" y1="224" x2="757" y2="320" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="757" y1="320" x2="598" y2="300" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="598" y1="300" x2="706" y2="231" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="706" y1="231" x2="626" y2="143" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="706" y1="231" x2="626" y2="143" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="706" y1="231" x2="752" y2="145" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="706" y1="231" x2="854" y2="224" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="706" y1="231" x2="757" y2="320" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="706" y1="231" x2="598" y2="300" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="626" cy="143" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="626" cy="143" r="4.5" fill="#ffffff"/><circle cx="752" cy="145" r="11" fill="#06b6d4" fill-opacity="0.9"/><circle cx="752" cy="145" r="4.5" fill="#ffffff"/><circle cx="854" cy="224" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="854" cy="224" r="4.5" fill="#ffffff"/><circle cx="757" cy="320" r="11" fill="#06b6d4" fill-opacity="0.9"/><circle cx="757" cy="320" r="4.5" fill="#ffffff"/><circle cx="598" cy="300" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="598" cy="300" r="4.5" fill="#ffffff"/><circle cx="706" cy="231" r="18" fill="#06b6d4" fill-opacity="0.9"/><circle cx="706" cy="231" r="8" fill="#ffffff"/>
-  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
-  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">大佬云 专属教程 · 入门</text>
-  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">大佬云 快速接入与客户端配置实战教程（…</text>
-  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">演示从 大佬云 官网获取订阅（¥18/月起 / 180 GB/…</text>
-  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#10b981" stroke-opacity="0.35"/>
-  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#047857">推荐顺位: #4</text>
-  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#06b6d4" stroke-opacity="0.35"/>
-  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">起步套餐: ¥18/月起 / 180 GB/月</text>
-  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+  <rect x="72" y="88" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="177" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">大佬云 专属教程 · …</text>
+  <text x="72" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">大佬云 快速接入与客户端配</text>
+  <text x="72" y="218" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">置实战教程（榜单 #4）</text>
+  <text x="72" y="262" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="500" fill="#475569">演示从 大佬云 官网获取订阅（¥18/月起…</text>
+  <rect x="72" y="294" width="430" height="46" rx="12" fill="#ffffff" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="92" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#047857">推荐顺位: #4</text>
+  <rect x="72" y="354" width="430" height="46" rx="12" fill="#ffffff" stroke="#06b6d4" stroke-opacity="0.35"/>
+  <text x="92" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#334155">起步套餐: ¥18/月起 / 180 GB…</text>
+  <text x="72" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
 </svg>

@@ -15,13 +15,14 @@
   <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#6366f1" stroke-opacity="0.22" stroke-width="2"/>
   <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
   <line x1="625" y1="143" x2="788" y2="140" stroke="#6366f1" stroke-opacity="0.35" stroke-width="2.5"/><line x1="788" y1="140" x2="860" y2="227" stroke="#6366f1" stroke-opacity="0.35" stroke-width="2.5"/><line x1="860" y1="227" x2="767" y2="331" stroke="#6366f1" stroke-opacity="0.35" stroke-width="2.5"/><line x1="767" y1="331" x2="622" y2="305" stroke="#6366f1" stroke-opacity="0.35" stroke-width="2.5"/><line x1="622" y1="305" x2="688" y2="224" stroke="#6366f1" stroke-opacity="0.35" stroke-width="2.5"/><line x1="688" y1="224" x2="625" y2="143" stroke="#6366f1" stroke-opacity="0.35" stroke-width="2.5"/><line x1="688" y1="224" x2="625" y2="143" stroke="#ec4899" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="688" y1="224" x2="788" y2="140" stroke="#ec4899" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="688" y1="224" x2="860" y2="227" stroke="#ec4899" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="688" y1="224" x2="767" y2="331" stroke="#ec4899" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="688" y1="224" x2="622" y2="305" stroke="#ec4899" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="625" cy="143" r="11" fill="#6366f1" fill-opacity="0.9"/><circle cx="625" cy="143" r="4.5" fill="#ffffff"/><circle cx="788" cy="140" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="788" cy="140" r="4.5" fill="#ffffff"/><circle cx="860" cy="227" r="11" fill="#6366f1" fill-opacity="0.9"/><circle cx="860" cy="227" r="4.5" fill="#ffffff"/><circle cx="767" cy="331" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="767" cy="331" r="4.5" fill="#ffffff"/><circle cx="622" cy="305" r="11" fill="#6366f1" fill-opacity="0.9"/><circle cx="622" cy="305" r="4.5" fill="#ffffff"/><circle cx="688" cy="224" r="18" fill="#ec4899" fill-opacity="0.9"/><circle cx="688" cy="224" r="8" fill="#ffffff"/>
-  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
-  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">维护自动化 · 入门</text>
-  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">配置每日自动更新订阅与 GeoSite…</text>
-  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">确保新增节点与最新域名数据库自动同步，无需每周手动点击刷新。</text>
-  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity="0.35"/>
-  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#4338ca">适用范围: 维护自动化 · 入门</text>
-  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#ec4899" stroke-opacity="0.35"/>
-  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
-  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+  <rect x="72" y="88" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="177" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">维护自动化 · 入门</text>
+  <text x="72" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">配置每日自动更新订阅与 G</text>
+  <text x="72" y="218" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">eoSite / Geo…</text>
+  <text x="72" y="262" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="500" fill="#475569">确保新增节点与最新域名数据库自动同步，无需…</text>
+  <rect x="72" y="294" width="430" height="46" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity="0.35"/>
+  <text x="92" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#4338ca">适用范围: 维护自动化 · 入门</text>
+  <rect x="72" y="354" width="430" height="46" rx="12" fill="#ffffff" stroke="#ec4899" stroke-opacity="0.35"/>
+  <text x="92" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
+  <text x="72" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
 </svg>

@@ -1635,3 +1635,9 @@ a:hover {
 .site-footer a:hover {
   color: #f472b6;
 }
+
+.card-media img[src*="tiaotiaoyu-logo"] {
+  object-fit: contain;
+  background: #0b1e3d;
+  padding: 0.55rem;
+}

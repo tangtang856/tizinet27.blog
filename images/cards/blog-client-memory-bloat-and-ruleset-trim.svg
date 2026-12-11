@@ -15,13 +15,14 @@
   <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#10b981" stroke-opacity="0.22" stroke-width="2"/>
   <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
   <line x1="622" y1="152" x2="783" y2="140" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="783" y1="140" x2="874" y2="230" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="874" y1="230" x2="764" y2="341" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="764" y1="341" x2="604" y2="308" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="604" y1="308" x2="699" y2="221" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="699" y1="221" x2="622" y2="152" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="699" y1="221" x2="622" y2="152" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="699" y1="221" x2="783" y2="140" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="699" y1="221" x2="874" y2="230" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="699" y1="221" x2="764" y2="341" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="699" y1="221" x2="604" y2="308" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="622" cy="152" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="622" cy="152" r="4.5" fill="#ffffff"/><circle cx="783" cy="140" r="11" fill="#06b6d4" fill-opacity="0.9"/><circle cx="783" cy="140" r="4.5" fill="#ffffff"/><circle cx="874" cy="230" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="874" cy="230" r="4.5" fill="#ffffff"/><circle cx="764" cy="341" r="11" fill="#06b6d4" fill-opacity="0.9"/><circle cx="764" cy="341" r="4.5" fill="#ffffff"/><circle cx="604" cy="308" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="604" cy="308" r="4.5" fill="#ffffff"/><circle cx="699" cy="221" r="18" fill="#06b6d4" fill-opacity="0.9"/><circle cx="699" cy="221" r="8" fill="#ffffff"/>
-  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
-  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">运维排错</text>
-  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">代理客户端内存占用过高的原因与 SRS…</text>
-  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">系统解析「代理客户端内存占用过高的原因与 SRS 规则集瘦身技…</text>
-  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#10b981" stroke-opacity="0.35"/>
-  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#047857">技术主题: 运维排错</text>
-  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#06b6d4" stroke-opacity="0.35"/>
-  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">核验更新: 2027-12-11</text>
-  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+  <rect x="72" y="88" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="177" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">运维排错</text>
+  <text x="72" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">代理客户端内存占用过高的原</text>
+  <text x="72" y="218" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">因与 SRS 规则集瘦身…</text>
+  <text x="72" y="262" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="500" fill="#475569">系统解析「代理客户端内存占用过高的原因与 …</text>
+  <rect x="72" y="294" width="430" height="46" rx="12" fill="#ffffff" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="92" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#047857">技术主题: 运维排错</text>
+  <rect x="72" y="354" width="430" height="46" rx="12" fill="#ffffff" stroke="#06b6d4" stroke-opacity="0.35"/>
+  <text x="92" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#334155">核验更新: 2027-12-11</text>
+  <text x="72" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
 </svg>

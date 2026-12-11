@@ -15,13 +15,14 @@
   <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#a855f7" stroke-opacity="0.22" stroke-width="2"/>
   <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
   <line x1="605" y1="150" x2="753" y2="126" stroke="#a855f7" stroke-opacity="0.35" stroke-width="2.5"/><line x1="753" y1="126" x2="866" y2="222" stroke="#a855f7" stroke-opacity="0.35" stroke-width="2.5"/><line x1="866" y1="222" x2="739" y2="339" stroke="#a855f7" stroke-opacity="0.35" stroke-width="2.5"/><line x1="739" y1="339" x2="623" y2="299" stroke="#a855f7" stroke-opacity="0.35" stroke-width="2.5"/><line x1="623" y1="299" x2="693" y2="223" stroke="#a855f7" stroke-opacity="0.35" stroke-width="2.5"/><line x1="693" y1="223" x2="605" y2="150" stroke="#a855f7" stroke-opacity="0.35" stroke-width="2.5"/><line x1="693" y1="223" x2="605" y2="150" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="693" y1="223" x2="753" y2="126" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="693" y1="223" x2="866" y2="222" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="693" y1="223" x2="739" y2="339" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="693" y1="223" x2="623" y2="299" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="605" cy="150" r="11" fill="#a855f7" fill-opacity="0.9"/><circle cx="605" cy="150" r="4.5" fill="#ffffff"/><circle cx="753" cy="126" r="11" fill="#06b6d4" fill-opacity="0.9"/><circle cx="753" cy="126" r="4.5" fill="#ffffff"/><circle cx="866" cy="222" r="11" fill="#a855f7" fill-opacity="0.9"/><circle cx="866" cy="222" r="4.5" fill="#ffffff"/><circle cx="739" cy="339" r="11" fill="#06b6d4" fill-opacity="0.9"/><circle cx="739" cy="339" r="4.5" fill="#ffffff"/><circle cx="623" cy="299" r="11" fill="#a855f7" fill-opacity="0.9"/><circle cx="623" cy="299" r="4.5" fill="#ffffff"/><circle cx="693" cy="223" r="18" fill="#06b6d4" fill-opacity="0.9"/><circle cx="693" cy="223" r="8" fill="#ffffff"/>
-  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
-  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">tvOS · 进阶</text>
-  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">Apple TV (tvOS)：网关接…</text>
-  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">为家庭客厅 Apple TV 配置稳定的 4K 流媒体与低缓冲…</text>
-  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#a855f7" stroke-opacity="0.35"/>
-  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#7e22ce">适用范围: tvOS · 进阶</text>
-  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#06b6d4" stroke-opacity="0.35"/>
-  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
-  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+  <rect x="72" y="88" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="177" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">tvOS · 进阶</text>
+  <text x="72" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">Apple TV (tvO</text>
+  <text x="72" y="218" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">S)：网关接管与 Sta…</text>
+  <text x="72" y="262" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="500" fill="#475569">为家庭客厅 Apple TV 配置稳定的 …</text>
+  <rect x="72" y="294" width="430" height="46" rx="12" fill="#ffffff" stroke="#a855f7" stroke-opacity="0.35"/>
+  <text x="92" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#7e22ce">适用范围: tvOS · 进阶</text>
+  <rect x="72" y="354" width="430" height="46" rx="12" fill="#ffffff" stroke="#06b6d4" stroke-opacity="0.35"/>
+  <text x="92" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
+  <text x="72" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
 </svg>

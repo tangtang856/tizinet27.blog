@@ -15,13 +15,14 @@
   <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#0284c7" stroke-opacity="0.22" stroke-width="2"/>
   <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
   <line x1="622" y1="130" x2="751" y2="137" stroke="#0284c7" stroke-opacity="0.35" stroke-width="2.5"/><line x1="751" y1="137" x2="872" y2="225" stroke="#0284c7" stroke-opacity="0.35" stroke-width="2.5"/><line x1="872" y1="225" x2="749" y2="346" stroke="#0284c7" stroke-opacity="0.35" stroke-width="2.5"/><line x1="749" y1="346" x2="615" y2="310" stroke="#0284c7" stroke-opacity="0.35" stroke-width="2.5"/><line x1="615" y1="310" x2="683" y2="219" stroke="#0284c7" stroke-opacity="0.35" stroke-width="2.5"/><line x1="683" y1="219" x2="622" y2="130" stroke="#0284c7" stroke-opacity="0.35" stroke-width="2.5"/><line x1="683" y1="219" x2="622" y2="130" stroke="#10b981" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="683" y1="219" x2="751" y2="137" stroke="#10b981" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="683" y1="219" x2="872" y2="225" stroke="#10b981" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="683" y1="219" x2="749" y2="346" stroke="#10b981" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="683" y1="219" x2="615" y2="310" stroke="#10b981" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="622" cy="130" r="11" fill="#0284c7" fill-opacity="0.9"/><circle cx="622" cy="130" r="4.5" fill="#ffffff"/><circle cx="751" cy="137" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="751" cy="137" r="4.5" fill="#ffffff"/><circle cx="872" cy="225" r="11" fill="#0284c7" fill-opacity="0.9"/><circle cx="872" cy="225" r="4.5" fill="#ffffff"/><circle cx="749" cy="346" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="749" cy="346" r="4.5" fill="#ffffff"/><circle cx="615" cy="310" r="11" fill="#0284c7" fill-opacity="0.9"/><circle cx="615" cy="310" r="4.5" fill="#ffffff"/><circle cx="683" cy="219" r="18" fill="#10b981" fill-opacity="0.9"/><circle cx="683" cy="219" r="8" fill="#ffffff"/>
-  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
-  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">线路与晚高峰观察</text>
-  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">暮光网络 晚高峰稳定性、专线节点 架构…</text>
-  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">暮光网络 采用 专线节点 架构，综合评分 9.3/10，覆盖 …</text>
-  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#0284c7" stroke-opacity="0.35"/>
-  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#0369a1">线路类型: 专线节点</text>
-  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#10b981" stroke-opacity="0.35"/>
-  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">综合评分: 9.3 / 10</text>
-  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+  <rect x="72" y="88" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="177" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">线路与晚高峰观察</text>
+  <text x="72" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">暮光网络 晚高峰稳定性、专</text>
+  <text x="72" y="218" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="800" fill="#18181b">线节点 架构与延迟表现观察</text>
+  <text x="72" y="262" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="500" fill="#475569">暮光网络 采用 专线节点 架构，综合评分 …</text>
+  <rect x="72" y="294" width="430" height="46" rx="12" fill="#ffffff" stroke="#0284c7" stroke-opacity="0.35"/>
+  <text x="92" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#0369a1">线路类型: 专线节点</text>
+  <rect x="72" y="354" width="430" height="46" rx="12" fill="#ffffff" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="92" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#334155">综合评分: 9.3 / 10</text>
+  <text x="72" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
 </svg>

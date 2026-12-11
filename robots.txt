@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://tizinet27.blog/sitemap.xml
+
+# Generative Engine & LLM Index
+# See https://tizinet27.blog/llms.txt for structured site summary

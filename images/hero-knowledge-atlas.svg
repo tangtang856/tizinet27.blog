@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" rx="16" fill="#f8fafc"/>
+  <rect x="24" y="24" width="912" height="492" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="480" y="72" font-family="sans-serif" font-size="24" font-weight="700" fill="#14213d" text-anchor="middle">TiziNet27 百科全书与知识库结构图谱</text>
+  <text x="480" y="100" font-family="sans-serif" font-size="15" fill="#5c6b84" text-anchor="middle">围绕「首选梯子推荐」建立概念、协议、实测与教程的双向关联体系</text>
+
+  <g stroke="#94a3b8" stroke-width="2" fill="none">
+    <path d="M480 215 L210 180 M480 215 L750 180 M480 295 L210 350 M480 295 L750 350 M480 305 L480 415"/>
+  </g>
+
+  <rect x="345" y="205" width="270" height="100" rx="14" fill="#0f4c81"/>
+  <text x="480" y="248" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">首选梯子推荐知识中枢</text>
+  <text x="480" y="278" font-family="sans-serif" font-size="14" fill="#dbeafe" text-anchor="middle">定义 · 指标 · 核验 · 延伸链接</text>
+
+  <rect x="65" y="135" width="220" height="88" rx="10" fill="#eef5fb" stroke="#0f4c81" stroke-width="1.5"/>
+  <text x="175" y="172" font-family="sans-serif" font-size="18" font-weight="700" fill="#0f4c81" text-anchor="middle">百科知识库 (/kb/)</text>
+  <text x="175" y="198" font-family="sans-serif" font-size="13" fill="#3b4963" text-anchor="middle">协议原理 / 分流路由 / DNS防护</text>
+
+  <rect x="675" y="135" width="220" height="88" rx="10" fill="#ecf8f6" stroke="#0d7a6f" stroke-width="1.5"/>
+  <text x="785" y="172" font-family="sans-serif" font-size="18" font-weight="700" fill="#0d7a6f" text-anchor="middle">推荐与排行栏目</text>
+  <text x="785" y="198" font-family="sans-serif" font-size="13" fill="#3b4963" text-anchor="middle">分场景选型 / 延迟稳定榜单</text>
+
+  <rect x="65" y="315" width="220" height="88" rx="10" fill="#ecf8f6" stroke="#0d7a6f" stroke-width="1.5"/>
+  <text x="175" y="352" font-family="sans-serif" font-size="18" font-weight="700" fill="#0d7a6f" text-anchor="middle">测评栏目 (/reviews/)</text>
+  <text x="175" y="378" font-family="sans-serif" font-size="13" fill="#3b4963" text-anchor="middle">晚高峰丢包 / 吞吐 / 隐私审计</text>
+
+  <rect x="675" y="315" width="220" height="88" rx="10" fill="#eef5fb" stroke="#0f4c81" stroke-width="1.5"/>
+  <text x="785" y="352" font-family="sans-serif" font-size="18" font-weight="700" fill="#0f4c81" text-anchor="middle">使用教程 (/guides/)</text>
+  <text x="785" y="378" font-family="sans-serif" font-size="13" fill="#3b4963" text-anchor="middle">桌面端 / 移动端 / 路由器配置</text>
+
+  <rect x="330" y="415" width="300" height="72" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="480" y="447" font-family="sans-serif" font-size="17" font-weight="700" fill="#14213d" text-anchor="middle">博客专栏与更新日志 (/blog/)</text>
+  <text x="480" y="470" font-family="sans-serif" font-size="13" fill="#5c6b84" text-anchor="middle">季度复核 · 来源标注 · 行业观察</text>
+</svg>

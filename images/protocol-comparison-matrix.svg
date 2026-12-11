@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="32" y="32" width="896" height="476" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="480" y="76" font-family="sans-serif" font-size="24" font-weight="700" fill="#14213d" text-anchor="middle">主流网络代理传输协议特征对比架构</text>
+  <text x="480" y="104" font-family="sans-serif" font-size="14" fill="#5c6b84" text-anchor="middle">传输层载体、握手开销、抗丢包能力与常见适用场景</text>
+
+  <g font-family="sans-serif">
+    <rect x="64" y="135" width="832" height="48" rx="8" fill="#0f4c81"/>
+    <text x="140" y="165" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">协议类型</text>
+    <text x="320" y="165" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">底层传输</text>
+    <text x="515" y="165" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">握手与特征控制</text>
+    <text x="745" y="165" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">典型适用环境</text>
+
+    <rect x="64" y="195" width="832" height="62" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="140" y="231" font-size="15" font-weight="700" fill="#14213d" text-anchor="middle">VLESS + Reality</text>
+    <text x="320" y="231" font-size="14" fill="#3b4963" text-anchor="middle">TCP / XTLS Vision</text>
+    <text x="515" y="231" font-size="14" fill="#3b4963" text-anchor="middle">复用真实 TLS 握手，低特征</text>
+    <text x="745" y="231" font-size="14" fill="#3b4963" text-anchor="middle">高稳定日常办公与科研访问</text>
+
+    <rect x="64" y="267" width="832" height="62" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="140" y="303" font-size="15" font-weight="700" fill="#14213d" text-anchor="middle">Trojan-Go / TLS</text>
+    <text x="320" y="303" font-size="14" fill="#3b4963" text-anchor="middle">TCP + 标准 HTTPS TLS</text>
+    <text x="515" y="303" font-size="14" fill="#3b4963" text-anchor="middle">伪装标准 Web 流量，回落机制</text>
+    <text x="745" y="303" font-size="14" fill="#3b4963" text-anchor="middle">全平台客户端通用兼容场景</text>
+
+    <rect x="64" y="339" width="832" height="62" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="140" y="375" font-size="15" font-weight="700" fill="#0d7a6f" text-anchor="middle">Hysteria2 (QUIC)</text>
+    <text x="320" y="375" font-size="14" fill="#3b4963" text-anchor="middle">UDP / QUIC + Brutal</text>
+    <text x="515" y="375" font-size="14" fill="#3b4963" text-anchor="middle">0-RTT/1-RTT 快速建连</text>
+    <text x="745" y="375" font-size="14" fill="#3b4963" text-anchor="middle">高丢包移动网络、4K 流媒体</text>
+
+    <rect x="64" y="411" width="832" height="62" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="140" y="447" font-size="15" font-weight="700" fill="#14213d" text-anchor="middle">WireGuard</text>
+    <text x="320" y="447" font-size="14" fill="#3b4963" text-anchor="middle">UDP / L3 内核级隧道</text>
+    <text x="515" y="447" font-size="14" fill="#3b4963" text-anchor="middle">极简密钥交换，极低 CPU 开销</text>
+    <text x="745" y="447" font-size="14" fill="#3b4963" text-anchor="middle">企业组网与固定低干扰线路</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="32" y="32" width="896" height="476" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="480" y="78" font-family="sans-serif" font-size="24" font-weight="700" fill="#14213d" text-anchor="middle">「首选梯子推荐」四维客观评估模型</text>
+  <text x="480" y="106" font-family="sans-serif" font-size="14" fill="#5c6b84" text-anchor="middle">避免单一测速误区：综合线路质量、协议抗干扰、客户端生态与隐私透明度</text>
+
+  <rect x="64" y="140" width="390" height="150" rx="12" fill="#eef5fb" stroke="#0f4c81"/>
+  <text x="90" y="180" font-family="sans-serif" font-size="19" font-weight="700" fill="#0f4c81">01. 线路与网络传输质量（35%）</text>
+  <text x="90" y="212" font-family="sans-serif" font-size="14" fill="#3b4963">• 晚高峰 RTT 抖动与丢包率测试</text>
+  <text x="90" y="238" font-family="sans-serif" font-size="14" fill="#3b4963">• 入口链路冗余（BGP / IEPL / 多线接入）</text>
+  <text x="90" y="264" font-family="sans-serif" font-size="14" fill="#3b4963">• 跨区域节点可用性与 DNS 解析精度</text>
+
+  <rect x="506" y="140" width="390" height="150" rx="12" fill="#ecf8f6" stroke="#0d7a6f"/>
+  <text x="532" y="180" font-family="sans-serif" font-size="19" font-weight="700" fill="#0d7a6f">02. 传输协议与安全合规（25%）</text>
+  <text x="532" y="212" font-family="sans-serif" font-size="14" fill="#3b4963">• 支持现代低特征协议（VLESS / Trojan / Hy2）</text>
+  <text x="532" y="238" font-family="sans-serif" font-size="14" fill="#3b4963">• 前向保密（PFS）与现代 AEAD 加密套件</text>
+  <text x="532" y="264" font-family="sans-serif" font-size="14" fill="#3b4963">• 隐私政策与最小日志留存承诺</text>
+
+  <rect x="64" y="320" width="390" height="150" rx="12" fill="#ecf8f6" stroke="#0d7a6f"/>
+  <text x="90" y="360" font-family="sans-serif" font-size="19" font-weight="700" fill="#0d7a6f">03. 客户端生态与分流能力（20%）</text>
+  <text x="90" y="392" font-family="sans-serif" font-size="14" fill="#3b4963">• 覆盖 Windows / macOS / iOS / Android / 软路由</text>
+  <text x="90" y="418" font-family="sans-serif" font-size="14" fill="#3b4963">• 兼容 Clash Meta (Mihomo) 与 sing-box 订阅</text>
+  <text x="90" y="444" font-family="sans-serif" font-size="14" fill="#3b4963">• 支持 GeoSite / GeoIP 精细化智能分流</text>
+
+  <rect x="506" y="320" width="390" height="150" rx="12" fill="#eef5fb" stroke="#0f4c81"/>
+  <text x="532" y="360" font-family="sans-serif" font-size="19" font-weight="700" fill="#0f4c81">04. 透明运营与长期可维护（20%）</text>
+  <text x="532" y="392" font-family="sans-serif" font-size="14" fill="#3b4963">• 明确的流量计费与设备并发说明</text>
+  <text x="532" y="418" font-family="sans-serif" font-size="14" fill="#3b4963">• 节点状态监控与故障公告响应速度</text>
+  <text x="532" y="444" font-family="sans-serif" font-size="14" fill="#3b4963">• 历史稳定性记录与版本迭代连续性</text>
+</svg>

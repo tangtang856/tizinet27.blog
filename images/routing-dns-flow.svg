@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="32" y="32" width="896" height="476" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="480" y="76" font-family="sans-serif" font-size="24" font-weight="700" fill="#14213d" text-anchor="middle">智能分流规则与 DNS 防泄漏处理流程</text>
+  <text x="480" y="104" font-family="sans-serif" font-size="14" fill="#5c6b84" text-anchor="middle">Fake-IP / Redir-Host 解析顺序与本地/加密隧道出站分流示意</text>
+
+  <g font-family="sans-serif">
+    <rect x="64" y="210" width="160" height="96" rx="10" fill="#eef5fb" stroke="#0f4c81" stroke-width="1.5"/>
+    <text x="144" y="250" font-size="16" font-weight="700" fill="#0f4c81" text-anchor="middle">1. 应用发起请求</text>
+    <text x="144" y="276" font-size="13" fill="#3b4963" text-anchor="middle">浏览器 / 终端 / App</text>
+
+    <path d="M224 258 L278 258" stroke="#0f4c81" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <rect x="280" y="195" width="195" height="126" rx="10" fill="#ecf8f6" stroke="#0d7a6f" stroke-width="1.5"/>
+    <text x="377" y="232" font-size="16" font-weight="700" fill="#0d7a6f" text-anchor="middle">2. 规则路由引擎</text>
+    <text x="377" y="258" font-size="13" fill="#3b4963" text-anchor="middle">GeoSite 域名分类</text>
+    <text x="377" y="280" font-size="13" fill="#3b4963" text-anchor="middle">GeoIP / CIDR 匹配</text>
+    <text x="377" y="302" font-size="13" fill="#3b4963" text-anchor="middle">DoH / DoT 安全解析</text>
+
+    <path d="M475 232 L548 180" stroke="#0d7a6f" stroke-width="2"/>
+    <path d="M475 282 L548 340" stroke="#0f4c81" stroke-width="2"/>
+
+    <rect x="550" y="135" width="330" height="92" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="715" y="172" font-size="16" font-weight="700" fill="#14213d" text-anchor="middle">3A. DIRECT 直连出站</text>
+    <text x="715" y="198" font-size="13" fill="#5c6b84" text-anchor="middle">本地服务 / 局域网 / 境内常见域名零额外延迟</text>
+
+    <rect x="550" y="295" width="330" height="106" rx="10" fill="#eef5fb" stroke="#0f4c81" stroke-width="1.5"/>
+    <text x="715" y="332" font-size="16" font-weight="700" fill="#0f4c81" text-anchor="middle">3B. PROXY 加密隧道出站</text>
+    <text x="715" y="358" font-size="13" fill="#3b4963" text-anchor="middle">远程 DNS 解析防污染 · 策略组自动测速切换</text>
+    <text x="715" y="380" font-size="13" fill="#3b4963" text-anchor="middle">覆盖科研检索、跨区协作与海外流媒体</text>
+
+    <rect x="64" y="428" width="816" height="52" rx="8" fill="#fffbeb" stroke="#f59e0b"/>
+    <text x="472" y="459" font-size="14" font-weight="600" fill="#92400e" text-anchor="middle">核验要点：启用 TUN 模式并阻断明文 UDP/53 端口，可显著降低 Windows/macOS 系统级 DNS 泄漏风险</text>
+  </g>
+</svg>

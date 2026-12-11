@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="32" y="32" width="896" height="476" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="480" y="76" font-family="sans-serif" font-size="24" font-weight="700" fill="#14213d" text-anchor="middle">多平台客户端标准化配置与验收流程</text>
+  <text x="480" y="104" font-family="sans-serif" font-size="14" fill="#5c6b84" text-anchor="middle">适用于 Windows、macOS、iOS 与 Android 的四步安全上线步骤</text>
+
+  <g font-family="sans-serif">
+    <rect x="66" y="160" width="190" height="230" rx="12" fill="#eef5fb" stroke="#0f4c81" stroke-width="1.5"/>
+    <circle cx="161" cy="202" r="22" fill="#0f4c81"/>
+    <text x="161" y="209" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="161" y="250" font-size="17" font-weight="700" fill="#14213d" text-anchor="middle">核验客户端来源</text>
+    <text x="161" y="282" font-size="13" fill="#3b4963" text-anchor="middle">仅从 GitHub Release</text>
+    <text x="161" y="304" font-size="13" fill="#3b4963" text-anchor="middle">或官方应用商店获取</text>
+    <text x="161" y="326" font-size="13" fill="#3b4963" text-anchor="middle">校验 SHA-256 哈希</text>
+
+    <rect x="278" y="160" width="190" height="230" rx="12" fill="#ecf8f6" stroke="#0d7a6f" stroke-width="1.5"/>
+    <circle cx="373" cy="202" r="22" fill="#0d7a6f"/>
+    <text x="373" y="209" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="373" y="250" font-size="17" font-weight="700" fill="#14213d" text-anchor="middle">导入订阅与规则</text>
+    <text x="373" y="282" font-size="13" fill="#3b4963" text-anchor="middle">配置 Mihomo/sing-box</text>
+    <text x="373" y="304" font-size="13" fill="#3b4963" text-anchor="middle">设置自动更新间隔</text>
+    <text x="373" y="326" font-size="13" fill="#3b4963" text-anchor="middle">开启规则分流模式</text>
+
+    <rect x="490" y="160" width="190" height="230" rx="12" fill="#eef5fb" stroke="#0f4c81" stroke-width="1.5"/>
+    <circle cx="585" cy="202" r="22" fill="#0f4c81"/>
+    <text x="585" y="209" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="585" y="250" font-size="17" font-weight="700" fill="#14213d" text-anchor="middle">启用 TUN 与防泄漏</text>
+    <text x="585" y="282" font-size="13" fill="#3b4963" text-anchor="middle">开启虚拟网卡接管</text>
+    <text x="585" y="304" font-size="13" fill="#3b4963" text-anchor="middle">启用 DoH/Fake-IP</text>
+    <text x="585" y="326" font-size="13" fill="#3b4963" text-anchor="middle">限制浏览器 WebRTC</text>
+
+    <rect x="702" y="160" width="190" height="230" rx="12" fill="#ecf8f6" stroke="#0d7a6f" stroke-width="1.5"/>
+    <circle cx="797" cy="202" r="22" fill="#0d7a6f"/>
+    <text x="797" y="209" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="797" y="250" font-size="17" font-weight="700" fill="#14213d" text-anchor="middle">连通与延迟验收</text>
+    <text x="797" y="282" font-size="13" fill="#3b4963" text-anchor="middle">核查出口 IP 与 DNS</text>
+    <text x="797" y="304" font-size="13" fill="#3b4963" text-anchor="middle">核验本地直连无绕远</text>
+    <text x="797" y="326" font-size="13" fill="#3b4963" text-anchor="middle">记录基线测速参数</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="macOS：Clash Verge Rev（Apple Silicon / Intel）安装与权限授权">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="177" cy="413" r="160" fill="#10b981" fill-opacity="0.09"/>
+  <circle cx="793" cy="122" r="130" fill="#06b6d4" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#10b981" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="619" y1="137" x2="777" y2="121" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="777" y1="121" x2="865" y2="241" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="865" y1="241" x2="738" y2="344" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="738" y1="344" x2="617" y2="306" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="617" y1="306" x2="699" y2="234" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="699" y1="234" x2="619" y2="137" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="699" y1="234" x2="619" y2="137" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="699" y1="234" x2="777" y2="121" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="699" y1="234" x2="865" y2="241" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="699" y1="234" x2="738" y2="344" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="699" y1="234" x2="617" y2="306" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="619" cy="137" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="619" cy="137" r="4.5" fill="#ffffff"/><circle cx="777" cy="121" r="11" fill="#06b6d4" fill-opacity="0.9"/><circle cx="777" cy="121" r="4.5" fill="#ffffff"/><circle cx="865" cy="241" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="865" cy="241" r="4.5" fill="#ffffff"/><circle cx="738" cy="344" r="11" fill="#06b6d4" fill-opacity="0.9"/><circle cx="738" cy="344" r="4.5" fill="#ffffff"/><circle cx="617" cy="306" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="617" cy="306" r="4.5" fill="#ffffff"/><circle cx="699" cy="234" r="18" fill="#06b6d4" fill-opacity="0.9"/><circle cx="699" cy="234" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">macOS · 入门</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">macOS：Clash Verge R…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">正确处理 macOS 隐私与安全性扩展授权，完成订阅导入与菜单…</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#047857">适用范围: macOS · 入门</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#06b6d4" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

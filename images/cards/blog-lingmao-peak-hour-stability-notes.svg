@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="灵猫 晚高峰稳定性、IPLC专线 架构与延迟表现观察">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf4ff"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="199" cy="451" r="160" fill="#d946ef" fill-opacity="0.09"/>
+  <circle cx="831" cy="134" r="130" fill="#3b82f6" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#d946ef" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  
+        <rect x="570" y="139" width="320" height="58" rx="14" fill="#d946ef" fill-opacity="0.9"/>
+        <rect x="590" y="219" width="300" height="58" rx="14" fill="#3b82f6" fill-opacity="0.85"/>
+        <rect x="570" y="299" width="320" height="58" rx="14" fill="#ffffff" stroke="#d946ef" stroke-width="2.5"/>
+        <rect x="605" y="379" width="265" height="44" rx="12" fill="#a21caf" fill-opacity="0.88"/>
+        <circle cx="605" cy="168" r="8" fill="#fff"/><circle cx="625" cy="248" r="8" fill="#fff"/><circle cx="605" cy="328" r="8" fill="#d946ef"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">线路与晚高峰观察</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">灵猫 晚高峰稳定性、IPLC专线 架构…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">灵猫 采用 IPLC专线 架构，综合评分 9.3/10，覆盖 …</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#d946ef" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#a21caf">线路类型: IPLC专线</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">综合评分: 9.3 / 10</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="隐形人 vs 大佬云：Hysteria2 协议与 5–8 台多设备团队对比">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#f5f3ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="151" cy="439" r="160" fill="#ec4899" fill-opacity="0.09"/>
+  <circle cx="809" cy="106" r="130" fill="#8b5cf6" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#ec4899" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="617" y1="138" x2="751" y2="140" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="751" y1="140" x2="867" y2="246" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="867" y1="246" x2="759" y2="343" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="759" y1="343" x2="602" y2="303" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="602" y1="303" x2="687" y2="222" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="687" y1="222" x2="617" y2="138" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="687" y1="222" x2="617" y2="138" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="687" y1="222" x2="751" y2="140" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="687" y1="222" x2="867" y2="246" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="687" y1="222" x2="759" y2="343" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="687" y1="222" x2="602" y2="303" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="617" cy="138" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="617" cy="138" r="4.5" fill="#ffffff"/><circle cx="751" cy="140" r="11" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="751" cy="140" r="4.5" fill="#ffffff"/><circle cx="867" cy="246" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="867" cy="246" r="4.5" fill="#ffffff"/><circle cx="759" cy="343" r="11" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="759" cy="343" r="4.5" fill="#ffffff"/><circle cx="602" cy="303" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="602" cy="303" r="4.5" fill="#ffffff"/><circle cx="687" cy="222" r="18" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="687" cy="222" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">横向对比</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">隐形人 vs 大佬云：Hysteria…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">比较两家同时支持 Hysteria2 与 5–8 台设备并发的…</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#ec4899" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#be185d">对比品牌数: 2 家</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">核验日期: 2027-12-11</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

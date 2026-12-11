@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="2027 15 家品牌每 GB 单价与低门槛月付性价比排行榜">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#fdf2f8"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="189" cy="431" r="160" fill="#6366f1" fill-opacity="0.09"/>
+  <circle cx="801" cy="104" r="130" fill="#ec4899" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#6366f1" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  
+      <polygon points="714,115 845,180 845,310 714,375 605,310 605,180" fill="#ffffff" fill-opacity="0.85" stroke="#6366f1" stroke-width="3.5"/>
+      <polygon points="714,155 810,200 810,290 714,335 640,290 640,200" fill="#ec4899" fill-opacity="0.22" stroke="#ec4899" stroke-width="2.5"/>
+      <circle cx="714" cy="245" r="34" fill="url(#g)"/>
+      <path d="M700 245 l10 10 l20 -22" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">性价比与单价榜</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">2027 15 家品牌每 GB 单价与…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">按入门套餐折算每 GB 价格排序，微风网络 Breezenet…</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#4338ca">最低单价: ¥0.040/GB (微风)</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#ec4899" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">最低月付: ¥4.9/月 (飞V)</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

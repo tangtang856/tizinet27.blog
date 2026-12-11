@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Windows：Clash Verge Rev 安装、订阅导入与开机自启设置教程">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="151" cy="469" r="160" fill="#22c55e" fill-opacity="0.09"/>
+  <circle cx="829" cy="96" r="130" fill="#0ea5e9" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#22c55e" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <rect x="550" y="110" width="350" height="295" rx="18" fill="#ffffff" fill-opacity="0.82" stroke="#0ea5e9" stroke-opacity="0.25"/><rect x="575" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="575" y="278" width="38" height="102" rx="10" fill="#22c55e" fill-opacity="0.9"/><rect x="637" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="637" y="185" width="38" height="195" rx="10" fill="#0ea5e9" fill-opacity="0.9"/><rect x="699" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="699" y="229" width="38" height="151" rx="10" fill="#22c55e" fill-opacity="0.9"/><rect x="761" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="761" y="161" width="38" height="219" rx="10" fill="#0ea5e9" fill-opacity="0.9"/><rect x="823" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="823" y="206" width="38" height="174" rx="10" fill="#22c55e" fill-opacity="0.9"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Windows · 入门</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">Windows：Clash Verge…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">完成 Windows 端开源 Mihomo 内核图形客户端安全…</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#22c55e" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#15803d">适用范围: Windows · 入门</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

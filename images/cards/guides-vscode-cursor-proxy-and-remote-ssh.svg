@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="VS Code 与 Cursor 编辑器网络代理及 Remote-SSH 插件连接设置">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="181" cy="439" r="160" fill="#10b981" fill-opacity="0.09"/>
+  <circle cx="799" cy="106" r="130" fill="#06b6d4" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#10b981" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <rect x="550" y="110" width="350" height="295" rx="18" fill="#ffffff" fill-opacity="0.82" stroke="#06b6d4" stroke-opacity="0.25"/><rect x="575" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="575" y="183" width="38" height="197" rx="10" fill="#10b981" fill-opacity="0.9"/><rect x="637" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="637" y="231" width="38" height="149" rx="10" fill="#06b6d4" fill-opacity="0.9"/><rect x="699" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="699" y="179" width="38" height="201" rx="10" fill="#10b981" fill-opacity="0.9"/><rect x="761" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="761" y="253" width="38" height="127" rx="10" fill="#06b6d4" fill-opacity="0.9"/><rect x="823" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="823" y="217" width="38" height="163" rx="10" fill="#10b981" fill-opacity="0.9"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">IDE 配置 · 入门</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">VS Code 与 Cursor 编辑…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">解决扩展市场无法加载及 Cursor AI 补全请求断连问题。</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#047857">适用范围: IDE 配置 · 入门</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#06b6d4" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

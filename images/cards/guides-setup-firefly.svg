@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="萤火虫（Firefly） 快速接入与客户端配置实战教程（榜单 #8）">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="100%" stop-color="#fff7ed"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="158" cy="462" r="160" fill="#fb7185" fill-opacity="0.09"/>
+  <circle cx="802" cy="103" r="130" fill="#f97316" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#fb7185" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="615" y1="150" x2="780" y2="136" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="780" y1="136" x2="860" y2="250" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="860" y1="250" x2="765" y2="342" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="765" y1="342" x2="606" y2="310" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="606" y1="310" x2="700" y2="226" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="700" y1="226" x2="615" y2="150" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="700" y1="226" x2="615" y2="150" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="700" y1="226" x2="780" y2="136" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="700" y1="226" x2="860" y2="250" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="700" y1="226" x2="765" y2="342" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="700" y1="226" x2="606" y2="310" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="615" cy="150" r="11" fill="#fb7185" fill-opacity="0.9"/><circle cx="615" cy="150" r="4.5" fill="#ffffff"/><circle cx="780" cy="136" r="11" fill="#f97316" fill-opacity="0.9"/><circle cx="780" cy="136" r="4.5" fill="#ffffff"/><circle cx="860" cy="250" r="11" fill="#fb7185" fill-opacity="0.9"/><circle cx="860" cy="250" r="4.5" fill="#ffffff"/><circle cx="765" cy="342" r="11" fill="#f97316" fill-opacity="0.9"/><circle cx="765" cy="342" r="4.5" fill="#ffffff"/><circle cx="606" cy="310" r="11" fill="#fb7185" fill-opacity="0.9"/><circle cx="606" cy="310" r="4.5" fill="#ffffff"/><circle cx="700" cy="226" r="18" fill="#f97316" fill-opacity="0.9"/><circle cx="700" cy="226" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">萤火虫（Firefly） …</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">萤火虫（Firefly） 快速接入与客…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">演示从 萤火虫（Firefly） 官网获取订阅（¥8/月起（年…</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#fb7185" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#be123c">推荐顺位: #8</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#f97316" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">起步套餐: ¥8/月起（年付折算） / 60 GB/月</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

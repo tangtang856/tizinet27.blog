@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Android：Clash Meta for Android 覆写规则与快捷磁贴配置">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#f5f3ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="151" cy="439" r="160" fill="#ec4899" fill-opacity="0.09"/>
+  <circle cx="829" cy="96" r="130" fill="#8b5cf6" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#ec4899" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="616" y1="140" x2="756" y2="129" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="756" y1="129" x2="858" y2="237" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="858" y1="237" x2="766" y2="342" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="766" y1="342" x2="624" y2="294" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="624" y1="294" x2="693" y2="225" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="693" y1="225" x2="616" y2="140" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="693" y1="225" x2="616" y2="140" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="693" y1="225" x2="756" y2="129" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="693" y1="225" x2="858" y2="237" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="693" y1="225" x2="766" y2="342" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="693" y1="225" x2="624" y2="294" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="616" cy="140" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="616" cy="140" r="4.5" fill="#ffffff"/><circle cx="756" cy="129" r="11" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="756" cy="129" r="4.5" fill="#ffffff"/><circle cx="858" cy="237" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="858" cy="237" r="4.5" fill="#ffffff"/><circle cx="766" cy="342" r="11" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="766" cy="342" r="4.5" fill="#ffffff"/><circle cx="624" cy="294" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="624" cy="294" r="4.5" fill="#ffffff"/><circle cx="693" cy="225" r="18" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="693" cy="225" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Android · 进阶</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">Android：Clash Meta …</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">将代理开关固定到安卓下拉快捷面板，并加载自定义直连补充规则。</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#ec4899" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#be185d">适用范围: Android · 进阶</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

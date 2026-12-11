@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="灵猫 AI 工具（ChatGPT/Claude）与流媒体解锁适配实录">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#fefce8"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="192" cy="458" r="160" fill="#14b8a6" fill-opacity="0.09"/>
+  <circle cx="828" cy="107" r="130" fill="#eab308" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#14b8a6" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  
+        <rect x="570" y="134" width="320" height="58" rx="14" fill="#14b8a6" fill-opacity="0.9"/>
+        <rect x="590" y="214" width="300" height="58" rx="14" fill="#eab308" fill-opacity="0.85"/>
+        <rect x="570" y="294" width="320" height="58" rx="14" fill="#ffffff" stroke="#14b8a6" stroke-width="2.5"/>
+        <rect x="605" y="374" width="265" height="44" rx="12" fill="#0f766e" fill-opacity="0.88"/>
+        <circle cx="605" cy="163" r="8" fill="#fff"/><circle cx="625" cy="243" r="8" fill="#fff"/><circle cx="605" cy="323" r="8" fill="#14b8a6"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">AI 与流媒体适配</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">灵猫 AI 工具（ChatGPT/Cl…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">灵猫 节点覆盖 香港、台湾、日本、新加坡、美国、英国，支持 C…</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#14b8a6" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#0f766e">AI 适配: ChatGPT / Claude 3.5…</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#eab308" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">流媒体: Netflix / Disney+</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

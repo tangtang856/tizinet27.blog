@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="节点负载率与测速仪并发线程数的关系详解">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="209" cy="411" r="160" fill="#10b981" fill-opacity="0.09"/>
+  <circle cx="841" cy="134" r="130" fill="#06b6d4" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#10b981" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="622" y1="154" x2="780" y2="129" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="780" y1="129" x2="864" y2="248" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="864" y1="248" x2="760" y2="335" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="760" y1="335" x2="602" y2="299" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="602" y1="299" x2="687" y2="221" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="687" y1="221" x2="622" y2="154" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5"/><line x1="687" y1="221" x2="622" y2="154" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="687" y1="221" x2="780" y2="129" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="687" y1="221" x2="864" y2="248" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="687" y1="221" x2="760" y2="335" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="687" y1="221" x2="602" y2="299" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="622" cy="154" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="622" cy="154" r="4.5" fill="#ffffff"/><circle cx="780" cy="129" r="11" fill="#06b6d4" fill-opacity="0.9"/><circle cx="780" cy="129" r="4.5" fill="#ffffff"/><circle cx="864" cy="248" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="864" cy="248" r="4.5" fill="#ffffff"/><circle cx="760" cy="335" r="11" fill="#06b6d4" fill-opacity="0.9"/><circle cx="760" cy="335" r="4.5" fill="#ffffff"/><circle cx="602" cy="299" r="11" fill="#10b981" fill-opacity="0.9"/><circle cx="602" cy="299" r="4.5" fill="#ffffff"/><circle cx="687" cy="221" r="18" fill="#06b6d4" fill-opacity="0.9"/><circle cx="687" cy="221" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">测速规范</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">节点负载率与测速仪并发线程数的关系详解</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">说明多线程测速跑满带宽与单线程日常网页响应体感不一致的技术根源。</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#047857">技术主题: 测速规范</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#06b6d4" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">核验更新: 2027-12-11</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

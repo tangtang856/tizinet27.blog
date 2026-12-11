@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Android TV / 电视盒子：局域网代理配置与 4K 流媒体加速指南">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="207" cy="443" r="160" fill="#22c55e" fill-opacity="0.09"/>
+  <circle cx="853" cy="102" r="130" fill="#0ea5e9" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#22c55e" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="615" y1="155" x2="757" y2="125" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2.5"/><line x1="757" y1="125" x2="866" y2="230" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2.5"/><line x1="866" y1="230" x2="737" y2="354" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2.5"/><line x1="737" y1="354" x2="611" y2="303" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2.5"/><line x1="611" y1="303" x2="705" y2="234" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2.5"/><line x1="705" y1="234" x2="615" y2="155" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2.5"/><line x1="705" y1="234" x2="615" y2="155" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="705" y1="234" x2="757" y2="125" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="705" y1="234" x2="866" y2="230" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="705" y1="234" x2="737" y2="354" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="705" y1="234" x2="611" y2="303" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="615" cy="155" r="11" fill="#22c55e" fill-opacity="0.9"/><circle cx="615" cy="155" r="4.5" fill="#ffffff"/><circle cx="757" cy="125" r="11" fill="#0ea5e9" fill-opacity="0.9"/><circle cx="757" cy="125" r="4.5" fill="#ffffff"/><circle cx="866" cy="230" r="11" fill="#22c55e" fill-opacity="0.9"/><circle cx="866" cy="230" r="4.5" fill="#ffffff"/><circle cx="737" cy="354" r="11" fill="#0ea5e9" fill-opacity="0.9"/><circle cx="737" cy="354" r="4.5" fill="#ffffff"/><circle cx="611" cy="303" r="11" fill="#22c55e" fill-opacity="0.9"/><circle cx="611" cy="303" r="4.5" fill="#ffffff"/><circle cx="705" cy="234" r="18" fill="#0ea5e9" fill-opacity="0.9"/><circle cx="705" cy="234" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Android TV · …</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">Android TV / 电视盒子：局…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">在智能电视端导入轻量规则或通过旁路由接管大屏观影流量。</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#22c55e" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#15803d">适用范围: Android TV · 进阶</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

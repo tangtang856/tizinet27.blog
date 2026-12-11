@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="DNS over HTTPS（DoH）与 DNS over TLS（DoT）性能对比">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="170" cy="450" r="160" fill="#0ea5e9" fill-opacity="0.09"/>
+  <circle cx="840" cy="85" r="130" fill="#6366f1" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#0ea5e9" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="603" y1="146" x2="753" y2="135" stroke="#0ea5e9" stroke-opacity="0.35" stroke-width="2.5"/><line x1="753" y1="135" x2="867" y2="250" stroke="#0ea5e9" stroke-opacity="0.35" stroke-width="2.5"/><line x1="867" y1="250" x2="770" y2="354" stroke="#0ea5e9" stroke-opacity="0.35" stroke-width="2.5"/><line x1="770" y1="354" x2="613" y2="312" stroke="#0ea5e9" stroke-opacity="0.35" stroke-width="2.5"/><line x1="613" y1="312" x2="683" y2="227" stroke="#0ea5e9" stroke-opacity="0.35" stroke-width="2.5"/><line x1="683" y1="227" x2="603" y2="146" stroke="#0ea5e9" stroke-opacity="0.35" stroke-width="2.5"/><line x1="683" y1="227" x2="603" y2="146" stroke="#6366f1" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="683" y1="227" x2="753" y2="135" stroke="#6366f1" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="683" y1="227" x2="867" y2="250" stroke="#6366f1" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="683" y1="227" x2="770" y2="354" stroke="#6366f1" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="683" y1="227" x2="613" y2="312" stroke="#6366f1" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="603" cy="146" r="11" fill="#0ea5e9" fill-opacity="0.9"/><circle cx="603" cy="146" r="4.5" fill="#ffffff"/><circle cx="753" cy="135" r="11" fill="#6366f1" fill-opacity="0.9"/><circle cx="753" cy="135" r="4.5" fill="#ffffff"/><circle cx="867" cy="250" r="11" fill="#0ea5e9" fill-opacity="0.9"/><circle cx="867" cy="250" r="4.5" fill="#ffffff"/><circle cx="770" cy="354" r="11" fill="#6366f1" fill-opacity="0.9"/><circle cx="770" cy="354" r="4.5" fill="#ffffff"/><circle cx="613" cy="312" r="11" fill="#0ea5e9" fill-opacity="0.9"/><circle cx="613" cy="312" r="4.5" fill="#ffffff"/><circle cx="683" cy="227" r="18" fill="#6366f1" fill-opacity="0.9"/><circle cx="683" cy="227" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">分流路由</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">DNS over HTTPS（DoH）…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">系统解析「DNS over HTTPS（DoH）与 DNS o…</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#0369a1">技术主题: 分流路由</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">核验更新: 2027-12-11</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

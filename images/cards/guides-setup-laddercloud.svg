@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="梯子云 LadderCloud 快速接入与客户端配置实战教程（榜单 #12）">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="192" cy="458" r="160" fill="#e11d48" fill-opacity="0.09"/>
+  <circle cx="798" cy="107" r="130" fill="#6366f1" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#e11d48" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <rect x="550" y="110" width="350" height="295" rx="18" fill="#ffffff" fill-opacity="0.82" stroke="#6366f1" stroke-opacity="0.25"/><rect x="575" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="575" y="182" width="38" height="198" rx="10" fill="#e11d48" fill-opacity="0.9"/><rect x="637" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="637" y="234" width="38" height="146" rx="10" fill="#6366f1" fill-opacity="0.9"/><rect x="699" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="699" y="252" width="38" height="128" rx="10" fill="#e11d48" fill-opacity="0.9"/><rect x="761" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="761" y="213" width="38" height="167" rx="10" fill="#6366f1" fill-opacity="0.9"/><rect x="823" y="135" width="38" height="245" rx="10" fill="#e2e8f0" fill-opacity="0.55"/><rect x="823" y="276" width="38" height="104" rx="10" fill="#e11d48" fill-opacity="0.9"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">梯子云 LadderClo…</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">梯子云 LadderCloud 快速接…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">演示从 梯子云 LadderCloud 官网获取订阅（¥25/…</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#e11d48" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#9f1239">推荐顺位: #12</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">起步套餐: ¥25/月起 / 125 GB/月</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

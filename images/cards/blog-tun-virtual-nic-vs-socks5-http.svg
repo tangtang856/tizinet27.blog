@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="系统级 TUN 虚拟网卡与传统 SOCKS5/HTTP 代理的区别">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#fefce8"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="160" cy="460" r="160" fill="#14b8a6" fill-opacity="0.09"/>
+  <circle cx="830" cy="115" r="130" fill="#eab308" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#14b8a6" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="622" y1="137" x2="783" y2="136" stroke="#14b8a6" stroke-opacity="0.35" stroke-width="2.5"/><line x1="783" y1="136" x2="862" y2="235" stroke="#14b8a6" stroke-opacity="0.35" stroke-width="2.5"/><line x1="862" y1="235" x2="763" y2="327" stroke="#14b8a6" stroke-opacity="0.35" stroke-width="2.5"/><line x1="763" y1="327" x2="617" y2="299" stroke="#14b8a6" stroke-opacity="0.35" stroke-width="2.5"/><line x1="617" y1="299" x2="699" y2="229" stroke="#14b8a6" stroke-opacity="0.35" stroke-width="2.5"/><line x1="699" y1="229" x2="622" y2="137" stroke="#14b8a6" stroke-opacity="0.35" stroke-width="2.5"/><line x1="699" y1="229" x2="622" y2="137" stroke="#eab308" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="699" y1="229" x2="783" y2="136" stroke="#eab308" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="699" y1="229" x2="862" y2="235" stroke="#eab308" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="699" y1="229" x2="763" y2="327" stroke="#eab308" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="699" y1="229" x2="617" y2="299" stroke="#eab308" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="622" cy="137" r="11" fill="#14b8a6" fill-opacity="0.9"/><circle cx="622" cy="137" r="4.5" fill="#ffffff"/><circle cx="783" cy="136" r="11" fill="#eab308" fill-opacity="0.9"/><circle cx="783" cy="136" r="4.5" fill="#ffffff"/><circle cx="862" cy="235" r="11" fill="#14b8a6" fill-opacity="0.9"/><circle cx="862" cy="235" r="4.5" fill="#ffffff"/><circle cx="763" cy="327" r="11" fill="#eab308" fill-opacity="0.9"/><circle cx="763" cy="327" r="4.5" fill="#ffffff"/><circle cx="617" cy="299" r="11" fill="#14b8a6" fill-opacity="0.9"/><circle cx="617" cy="299" r="4.5" fill="#ffffff"/><circle cx="699" cy="229" r="18" fill="#eab308" fill-opacity="0.9"/><circle cx="699" cy="229" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">分流路由</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">系统级 TUN 虚拟网卡与传统 SOC…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">系统解析「系统级 TUN 虚拟网卡与传统 SOCKS5/HTT…</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#14b8a6" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#0f766e">技术主题: 分流路由</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#eab308" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">核验更新: 2027-12-11</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

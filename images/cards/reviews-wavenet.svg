@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="浪网 WaveNet 2027 深度评测：套餐价格、月流量配额、节点分布与测速基准">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#f5f3ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="165" cy="425" r="160" fill="#ec4899" fill-opacity="0.09"/>
+  <circle cx="805" cy="120" r="130" fill="#8b5cf6" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#ec4899" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="605" y1="148" x2="783" y2="135" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="783" y1="135" x2="874" y2="234" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="874" y1="234" x2="765" y2="344" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="765" y1="344" x2="615" y2="293" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="615" y1="293" x2="686" y2="228" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="686" y1="228" x2="605" y2="148" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="686" y1="228" x2="605" y2="148" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="686" y1="228" x2="783" y2="135" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="686" y1="228" x2="874" y2="234" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="686" y1="228" x2="765" y2="344" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="686" y1="228" x2="615" y2="293" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="605" cy="148" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="605" cy="148" r="4.5" fill="#ffffff"/><circle cx="783" cy="135" r="11" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="783" cy="135" r="4.5" fill="#ffffff"/><circle cx="874" cy="234" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="874" cy="234" r="4.5" fill="#ffffff"/><circle cx="765" cy="344" r="11" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="765" cy="344" r="4.5" fill="#ffffff"/><circle cx="615" cy="293" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="615" cy="293" r="4.5" fill="#ffffff"/><circle cx="686" cy="228" r="18" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="686" cy="228" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">#13 · 评分 9.4</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">浪网 WaveNet</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">浪网 WaveNet 位列推荐榜 #13，综合评分高达 9.4…</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#ec4899" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#be185d">推荐顺位: #13</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">综合评分: 9.4 / 10.0</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

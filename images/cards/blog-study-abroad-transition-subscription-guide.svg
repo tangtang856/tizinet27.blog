@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="海外留学回国前后的跨区资源衔接与订阅选择建议">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="178" cy="412" r="160" fill="#22c55e" fill-opacity="0.09"/>
+  <circle cx="842" cy="123" r="130" fill="#0ea5e9" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#22c55e" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="628" y1="134" x2="775" y2="129" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2.5"/><line x1="775" y1="129" x2="853" y2="239" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2.5"/><line x1="853" y1="239" x2="759" y2="337" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2.5"/><line x1="759" y1="337" x2="624" y2="295" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2.5"/><line x1="624" y1="295" x2="685" y2="221" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2.5"/><line x1="685" y1="221" x2="628" y2="134" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2.5"/><line x1="685" y1="221" x2="628" y2="134" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="685" y1="221" x2="775" y2="129" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="685" y1="221" x2="853" y2="239" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="685" y1="221" x2="759" y2="337" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="685" y1="221" x2="624" y2="295" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="628" cy="134" r="11" fill="#22c55e" fill-opacity="0.9"/><circle cx="628" cy="134" r="4.5" fill="#ffffff"/><circle cx="775" cy="129" r="11" fill="#0ea5e9" fill-opacity="0.9"/><circle cx="775" cy="129" r="4.5" fill="#ffffff"/><circle cx="853" cy="239" r="11" fill="#22c55e" fill-opacity="0.9"/><circle cx="853" cy="239" r="4.5" fill="#ffffff"/><circle cx="759" cy="337" r="11" fill="#0ea5e9" fill-opacity="0.9"/><circle cx="759" cy="337" r="4.5" fill="#ffffff"/><circle cx="624" cy="295" r="11" fill="#22c55e" fill-opacity="0.9"/><circle cx="624" cy="295" r="4.5" fill="#ffffff"/><circle cx="685" cy="221" r="18" fill="#0ea5e9" fill-opacity="0.9"/><circle cx="685" cy="221" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">场景实战</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">海外留学回国前后的跨区资源衔接与订阅选…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">梳理留学期间及假期回国期间保留低成本不限时或月付灵活订阅的实用…</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#22c55e" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#15803d">场景适配: 飞V / 无忧 / 全球云</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">序号 #198</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

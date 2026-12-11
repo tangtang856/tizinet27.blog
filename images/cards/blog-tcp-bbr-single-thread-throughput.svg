@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="TCP BBR 拥塞控制对跨洋单线程吞吐的提升机制">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="137" cy="453" r="160" fill="#e11d48" fill-opacity="0.09"/>
+  <circle cx="803" cy="92" r="130" fill="#6366f1" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#e11d48" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  
+        <circle cx="746" cy="274" r="145" fill="none" stroke="#e11d48" stroke-opacity="0.22" stroke-width="2"/>
+        <circle cx="746" cy="274" r="102" fill="none" stroke="#6366f1" stroke-opacity="0.35" stroke-width="2.5" stroke-dasharray="10 6"/>
+        <circle cx="746" cy="274" r="60" fill="#e11d48" fill-opacity="0.16" stroke="#e11d48" stroke-width="2.5"/>
+        <circle cx="746" cy="274" r="22" fill="url(#g)"/>
+        <circle cx="651" cy="229" r="10" fill="#6366f1"/>
+        <circle cx="834" cy="326" r="12" fill="#e11d48"/>
+        <circle cx="801" cy="186" r="9" fill="#9f1239"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">传输调优</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">TCP BBR 拥塞控制对跨洋单线程吞…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">系统解析「TCP BBR 拥塞控制对跨洋单线程吞吐的提升机制」…</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#e11d48" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#9f1239">技术主题: 传输调优</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">核验更新: 2027-12-11</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

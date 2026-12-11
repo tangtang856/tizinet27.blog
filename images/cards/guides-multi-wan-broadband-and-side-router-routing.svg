@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="多拨宽带与旁路由出口分流策略配置思路">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="124" cy="466" r="160" fill="#e11d48" fill-opacity="0.09"/>
+  <circle cx="826" cy="119" r="130" fill="#6366f1" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#e11d48" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  
+        <rect x="555" y="110" width="345" height="290" rx="18" fill="#ffffff" fill-opacity="0.82" stroke="#e11d48" stroke-opacity="0.22"/>
+        <line x1="585" y1="360" x2="870" y2="360" stroke="#cbd5e1" stroke-width="2"/>
+        <line x1="585" y1="280" x2="870" y2="280" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+        <line x1="585" y1="200" x2="870" y2="200" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+        <path d="M585 300 Q660 242 725 171 T870 130" fill="none" stroke="#e11d48" stroke-width="5" stroke-linecap="round"/>
+        <path d="M585 356 Q660 288 725 251 T870 248" fill="none" stroke="#6366f1" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 6"/>
+        <circle cx="870" cy="130" r="8" fill="#e11d48"/><circle cx="870" cy="248" r="7" fill="#6366f1"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">软路由 · 专业</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">多拨宽带与旁路由出口分流策略配置思路</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">合理分配大流量下载出口与低延迟交互出口，避免跨线路由混乱。</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#e11d48" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#9f1239">适用范围: 软路由 · 专业</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#6366f1" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

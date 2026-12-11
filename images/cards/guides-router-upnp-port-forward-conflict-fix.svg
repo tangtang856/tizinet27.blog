@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="路由器端口转发与 UPnP 在透明代理环境下的冲突排查">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="100%" stop-color="#fff7ed"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="157" cy="463" r="160" fill="#fb7185" fill-opacity="0.09"/>
+  <circle cx="843" cy="132" r="130" fill="#f97316" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#fb7185" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="601" y1="151" x2="785" y2="123" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="785" y1="123" x2="869" y2="220" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="869" y1="220" x2="742" y2="326" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="742" y1="326" x2="613" y2="290" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="613" y1="290" x2="698" y2="235" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="698" y1="235" x2="601" y2="151" stroke="#fb7185" stroke-opacity="0.35" stroke-width="2.5"/><line x1="698" y1="235" x2="601" y2="151" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="698" y1="235" x2="785" y2="123" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="698" y1="235" x2="869" y2="220" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="698" y1="235" x2="742" y2="326" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="698" y1="235" x2="613" y2="290" stroke="#f97316" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="601" cy="151" r="11" fill="#fb7185" fill-opacity="0.9"/><circle cx="601" cy="151" r="4.5" fill="#ffffff"/><circle cx="785" cy="123" r="11" fill="#f97316" fill-opacity="0.9"/><circle cx="785" cy="123" r="4.5" fill="#ffffff"/><circle cx="869" cy="220" r="11" fill="#fb7185" fill-opacity="0.9"/><circle cx="869" cy="220" r="4.5" fill="#ffffff"/><circle cx="742" cy="326" r="11" fill="#f97316" fill-opacity="0.9"/><circle cx="742" cy="326" r="4.5" fill="#ffffff"/><circle cx="613" cy="290" r="11" fill="#fb7185" fill-opacity="0.9"/><circle cx="613" cy="290" r="4.5" fill="#ffffff"/><circle cx="698" cy="235" r="18" fill="#f97316" fill-opacity="0.9"/><circle cx="698" cy="235" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">软路由 · 排错</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">路由器端口转发与 UPnP 在透明代理…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">解决内网游戏机或 PT 下载在透明代理开启后端口开放异常的问题。</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#fb7185" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#be123c">适用范围: 软路由 · 排错</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#f97316" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

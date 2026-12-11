@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Python（pip / conda / uv）配置临时或持久化代理参数">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#f5f3ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="181" cy="439" r="160" fill="#ec4899" fill-opacity="0.09"/>
+  <circle cx="859" cy="126" r="130" fill="#8b5cf6" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#ec4899" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="625" y1="139" x2="787" y2="118" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="787" y1="118" x2="863" y2="224" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="863" y1="224" x2="738" y2="352" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="738" y1="352" x2="615" y2="310" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="615" y1="310" x2="698" y2="234" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="698" y1="234" x2="625" y2="139" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="698" y1="234" x2="625" y2="139" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="698" y1="234" x2="787" y2="118" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="698" y1="234" x2="863" y2="224" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="698" y1="234" x2="738" y2="352" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="698" y1="234" x2="615" y2="310" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="625" cy="139" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="625" cy="139" r="4.5" fill="#ffffff"/><circle cx="787" cy="118" r="11" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="787" cy="118" r="4.5" fill="#ffffff"/><circle cx="863" cy="224" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="863" cy="224" r="4.5" fill="#ffffff"/><circle cx="738" cy="352" r="11" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="738" cy="352" r="4.5" fill="#ffffff"/><circle cx="615" cy="310" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="615" cy="310" r="4.5" fill="#ffffff"/><circle cx="698" cy="234" r="18" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="698" cy="234" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Python 开发 · 入门</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">Python（pip / conda …</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">在虚拟环境与模型权重下载场景下精准指定代理出口并避免 SSL …</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#ec4899" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#be185d">适用范围: Python 开发 · 入门</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">预计耗时: 5–15 分钟</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>

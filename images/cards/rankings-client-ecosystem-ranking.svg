@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="2027 Q4 开源代理客户端内核与图形客户端生态排行">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#f5f3ff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="195" cy="455" r="160" fill="#ec4899" fill-opacity="0.09"/>
+  <circle cx="825" cy="120" r="130" fill="#8b5cf6" fill-opacity="0.1"/>
+  <rect x="36" y="34" width="888" height="472" rx="26" fill="#ffffff" fill-opacity="0.72" stroke="#ec4899" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="36" y="34" width="888" height="10" rx="5" fill="url(#g)"/>
+  <line x1="619" y1="135" x2="754" y2="117" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="754" y1="117" x2="871" y2="228" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="871" y1="228" x2="758" y2="328" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="758" y1="328" x2="611" y2="292" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="611" y1="292" x2="708" y2="234" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="708" y1="234" x2="619" y2="135" stroke="#ec4899" stroke-opacity="0.35" stroke-width="2.5"/><line x1="708" y1="234" x2="619" y2="135" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="708" y1="234" x2="754" y2="117" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="708" y1="234" x2="871" y2="228" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="708" y1="234" x2="758" y2="328" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><line x1="708" y1="234" x2="611" y2="292" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/><circle cx="619" cy="135" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="619" cy="135" r="4.5" fill="#ffffff"/><circle cx="754" cy="117" r="11" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="754" cy="117" r="4.5" fill="#ffffff"/><circle cx="871" cy="228" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="871" cy="228" r="4.5" fill="#ffffff"/><circle cx="758" cy="328" r="11" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="758" cy="328" r="4.5" fill="#ffffff"/><circle cx="611" cy="292" r="11" fill="#ec4899" fill-opacity="0.9"/><circle cx="611" cy="292" r="4.5" fill="#ffffff"/><circle cx="708" cy="234" r="18" fill="#8b5cf6" fill-opacity="0.9"/><circle cx="708" cy="234" r="8" fill="#ffffff"/>
+  <rect x="74" y="92" width="210" height="36" rx="18" fill="url(#g)"/>
+  <text x="179" y="116" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#ffffff">客户端生态榜</text>
+  <text x="74" y="196" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#18181b">2027 Q4 开源代理客户端内核与图…</text>
+  <text x="74" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="500" fill="#475569">底层内核方面，sing-box 与 Mihomo（Clash …</text>
+  <rect x="74" y="294" width="420" height="46" rx="12" fill="#ffffff" stroke="#ec4899" stroke-opacity="0.35"/>
+  <text x="94" y="323" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#be185d">评估对象: 内核与 GUI 客户端</text>
+  <rect x="74" y="354" width="420" height="46" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="94" y="383" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#334155">首选内核: Mihomo / sing-box</text>
+  <text x="74" y="458" font-family="ui-monospace, monospace" font-size="15" font-weight="700" fill="#64748b">TiziNet27 · tizinet27.blog · 2027</text>
+</svg>
